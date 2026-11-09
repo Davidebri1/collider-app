@@ -1,14 +1,15 @@
 {
-  "at": "2026-11-01T04:36:51Z",
-  "run": "41273770386",
+  "at": "2026-11-09T05:24:21Z",
+  "run": "42567069887",
   "results": [
     {
-      "id": "auto-from-source-114d58a0543e",
+      "id": "auto-from-source-6e345fceb138",
       "status": "applied",
-      "label": "auto pull 114d58a0543e",
+      "label": "auto pull 6e345fceb138",
       "written": [
         ".last_build_id",
         "404.html",
+        "account_config.js",
         "assets",
         "canvaskit",
         "favicon.png",
@@ -20,18 +21,19 @@
         "index.html",
         "main.dart.js",
         "manifest.json",
+        "proxy",
         "version.json"
       ],
       "removed": [
         "404.html"
       ],
-      "sha256": "870977e6f8e13a393e256bfe207ea3a0ebd15e64598877f6dd1e1fd3b8ce16fa",
-      "size": 15479481
+      "sha256": "b095d724e45392938b7cbbe88ca8db31e84d0f1a726076067c13641bee527d81",
+      "size": 17929174
     }
   ],
-  "applied": "870977e6f8e13a393e256bfe207ea3a0ebd15e64598877f6dd1e1fd3b8ce16fa",
-  "zip_sha256": "870977e6f8e13a393e256bfe207ea3a0ebd15e64598877f6dd1e1fd3b8ce16fa",
-  "source_commit": "114d58a0543e0c9746c1aece0c8001a99daab013",
-  "main_dart_js_sha256": "d4e7e1219297a558e756f69422043d3de268fc9c857a3b24f524a090aab8816e",
-  "expected_main_dart_js_sha256": "d4e7e1219297a558e756f69422043d3de268fc9c857a3b24f524a090aab8816e"
+  "applied": "b095d724e45392938b7cbbe88ca8db31e84d0f1a726076067c13641bee527d81",
+  "zip_sha256": "b095d724e45392938b7cbbe88ca8db31e84d0f1a726076067c13641bee527d81",
+  "source_commit": "6e345fceb138f6085d4995bf40d7e726dcb414cc",
+  "main_dart_js_sha256": "a1b9e06e305314fdb0bcf93dff2a31bb79ff2074d5ae728a3a6287a57097f623",
+  "expected_main_dart_js_sha256": "a1b9e06e305314fdb0bcf93dff2a31bb79ff2074d5ae728a3a6287a57097f623"
 }
